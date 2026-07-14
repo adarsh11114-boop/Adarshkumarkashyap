@@ -1,0 +1,27 @@
+#btn1, #btn2 {
+    
+    height: 50px;
+    width: 200px;
+    border-radius: 50%;
+    font-size: 50x;
+
+
+}
+#btn1{
+    background-color: blue;
+
+}
+#btn2{
+    background-color: chartreuse;
+}
+body{
+    background-color: black;
+    
+
+}
+h1{
+    background-color:white;
+    width :300px;
+
+
+}
